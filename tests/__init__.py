@@ -1,0 +1,1 @@
+"""Core recognizer tests."""
