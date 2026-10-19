@@ -68,7 +68,8 @@ def main() -> None:
                 "sample_id": sample.sample_id,
                 "ground_truth": sample.ground_truth,
                 "prediction": result.prediction,
-                "screenshot": f"screenshots/experiments/{sample.sample_id}.png",
+                # Leave empty until a usable screenshot is captured for this case.
+                "screenshot": "",
                 "dollar_distance_raw": result.dollar_distance_raw,
                 "hotzone_distance": result.hotzone_distance,
                 "final_distance": result.final_distance,

@@ -1,0 +1,2 @@
+sample_id,ground_truth,prediction,screenshot,dollar_distance_raw,hotzone_distance,final_distance,score,possible_reason
+1_S05,1,2,screenshots/experiments/1_S05.png,48.07410937249418,0.2823988639427638,0.27403835670403687,0.7259616432959631,

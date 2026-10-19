@@ -4,7 +4,7 @@ This repository implements a hand-coded $1 Unistroke Recognizer with nine Hot Zo
 
 ## Current milestone
 
-The core recognizer, Tkinter collection interface, and experiment runners are implemented. The remaining work is to collect the required template and test strokes, run the experiments, and inspect the generated results and figures.
+The core recognizer, Tkinter collection interface, and experiment runners are implemented. The required 30 templates, 50 baseline strokes, and 9 rotated strokes have been collected. All four planned experiments have been run, and the result tables and figures are available under `results/`.
 
 ## Requirements
 

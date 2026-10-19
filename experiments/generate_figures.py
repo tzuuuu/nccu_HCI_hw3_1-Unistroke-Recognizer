@@ -17,6 +17,9 @@ def _read_csv(path: Path) -> list[dict[str, str]]:
 
 def _pyplot():
     try:
+        import matplotlib
+
+        matplotlib.use("Agg")
         import matplotlib.pyplot as plt
     except ImportError as error:
         raise SystemExit("Install matplotlib with `python3.12 -m pip install matplotlib` to generate figures.") from error
